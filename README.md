@@ -1,49 +1,78 @@
-# 🌾 Plant Disease Detection using CNN & OpenCV  
+# Rice Plant Disease Detection
 
-A deep learning project to **detect rice plant diseases** using **Convolutional Neural Networks (CNNs)** and **OpenCV**.  
-It includes an interactive **Streamlit web app** where users can upload images of rice leaves and get instant predictions.  
+A CNN and OpenCV project for detecting rice leaf diseases, with a Streamlit interface for image predictions.
 
----
+## Overview
 
-## 🚀 Features
-- 📷 Upload rice plant leaf images for disease prediction  
-- 🤖 Trained **CNN model** for classification  
-- 🖼️ Image preprocessing with **OpenCV & NumPy**  
-- 🌐 User-friendly **Streamlit interface**  
-- 🔬 Built on **TensorFlow/Keras** for deep learning  
+A CNN and OpenCV project for detecting rice leaf diseases, with a Streamlit interface for image predictions.
 
----
+## Features
 
-## 🛠️ Tech Stack
-- **Python 3.8+**  
-- **TensorFlow / Keras**  
-- **OpenCV**  
-- **NumPy, Pandas, Matplotlib, Seaborn**  
-- **Streamlit** (for web app UI)  
+- Rice leaf image classification
+- trained CNN model
+- Streamlit upload interface
+- OpenCV-based image handling
 
----
+## Tech Stack
 
-## 📦 Installation & Setup  
+- **Language:** Python
+- **Machine learning:** scikit-learn, TensorFlow, or pandas as configured
+- **Interface:** Streamlit, Flask, or FastAPI
 
-1. **Clone the repository**  
-   ```bash
-   git clone https://github.com/YourUsername/plant-disease-detection.git
-   cd plant-disease-detection
-Create a virtual environment (recommended)
-python -m venv venv
-source venv/bin/activate   # Mac/Linux
-venv\Scripts\activate      # Windows
-Install dependencies
-pip install -r requirements.txt
-Run the app
+## Prerequisites
+
+- Python 3.9 or newer
+- pip
+- A virtual environment is recommended
+
+## Installation
+
+```bash
+git clone https://github.com/HusnainAhmed77/Plant-Disease-Detection-using-CNN---OpenCV.git
+cd Plant-Disease-Detection-using-CNN---OpenCV
+python -m venv .venv
+
+# macOS/Linux
+. .venv/bin/activate
+# Windows
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+## Usage
+
+```bash
 streamlit run app.py
+```
+Upload a rice leaf image through the browser interface to receive a class prediction.
 
-📊 Model Training
-Preprocessing done with OpenCV (resizing, normalization, augmentation).
-CNN trained on Rice Disease Dataset (can be swapped with other plant disease datasets).
-Evaluation metrics: Accuracy, Confusion Matrix, Precision/Recall.
+## Repository Structure
 
-📌 Future Improvements
-Extend dataset for more plant species
-Add mobile app integration
-Deploy model with FastAPI / Docker
+```text
+.DS_Store
+.gitattributes
+README.md
+Untitled.ipynb
+app.py
+class_indices.json
+image_names.txt
+requirements.txt
+rice_leaf_disease_model.h5
+script.py
+split_data
+test_image.jpg
+```
+
+## Data and Model Notes
+
+- Verify the repository dataset or model artifacts before deploying or using predictions for real-world decisions.
+- Notebook outputs and pre-trained artifacts may reflect the environment and data available at the time of training.
+- This project is for educational and demonstration purposes unless explicitly stated otherwise.
+
+## Contributing
+
+Contributions are welcome. Please open an issue describing a bug or enhancement before submitting a pull request.
+
+## License
+
+A license is not specified in the repository. Ask the repository owner before reuse or redistribution.
